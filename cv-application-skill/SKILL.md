@@ -48,6 +48,8 @@ For each requirement, map it to the candidate's evidence in a table:
 
 | Requirement | Candidate evidence | Status (Strong / Partial / Missing) |
 
+**Check the work behind the word before scoring.** The same word can mean different work in the JD and in the candidate's background. Before marking a requirement Strong, confirm that the candidate's evidence is the same kind of work, not only the same label. Example: "onboarding" can mean compliance or account onboarding (KYC, company documents, bank account checks, getting a customer approved), or technical onboarding and activation (a signed client integrating the product: plugin or API set-up, configuration, testing, cutover from a legacy platform, first live transaction). Evidence of one kind is Partial at most for the other, and the table should say plainly that the two differ. Other words that often hide this: "implementation", "integration", "account management", "operations", "support".
+
 Then list **everything missing**: skills, experience, tools, metrics or context needed to write a stronger CV. Ask the candidate specific questions to fill those gaps. **Do not draft bullets until they answer**, unless they explicitly tell you to proceed with what you have.
 
 ### 1.4 Draft the CV
